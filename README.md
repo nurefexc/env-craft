@@ -59,3 +59,5 @@ source ~/.envcraft.zsh-theme
 - Slow prompt: disable optional detections you don't need (e.g., heavy find calls) or reduce periodic updates by increasing __ENVCRAFT_UPDATE_INTERVAL.
 - If git calls are slow in very large repos, consider disabling portions of the git prompt or using a shallower status check.
 
+## License
+EnvCraft is released under the MIT License. See the included `LICENSE` file at the repository root for full terms: `./LICENSE`
